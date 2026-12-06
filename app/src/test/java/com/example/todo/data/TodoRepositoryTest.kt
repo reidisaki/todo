@@ -38,7 +38,8 @@ class TodoRepositoryTest {
 
     @Test
     fun `adding a todo calls dao insert`() = runTest {
-        repository.add("test")
+        coEvery { todo.name } returns "test"
+        repository.add(todo.name)
         coVerify { dao.insert(todo) }
     }
 
