@@ -7,9 +7,6 @@ It uses Compose, a ViewModel with StateFlow, Room and Retrofit. There is no Hilt
 
 ## Setup
 
-
-Open the android-todo folder in Android Studio, not the repo root. Then press Run.
-
 To install from a terminal:
 
 ```bash
